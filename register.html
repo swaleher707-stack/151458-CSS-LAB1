@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Fan Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">P4P Legends</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html" class="active">Fan Club Form</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Fan Club Registration</h1>
+        <div class="form-container">
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="favorite-boxer">Select Your Favorite Boxer</label>
+                    <select id="favorite-boxer" name="favorite-boxer" required>
+                        <option value="" disabled selected>Choose a boxer...</option>
+                        <option value="bivol">Dimitri Bivol</option>
+                        <option value="inoue">Naoya Inoue</option>
+                        <option value="rodriguez">Bam Rodriguez</option>
+                        <option value="stevenson">Shakur Stevenson</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="membership">Membership Tier</label>
+                    <select id="membership" name="membership">
+                        <option value="free">Standard (Free Updates)</option>
+                        <option value="premium">Premium (VIP Tickets Access)</option>
+                    </select>
+                </div>
+
+                <button type="submit">Submit Registration</button>
+            </form>
+        </div>
+    </main>
+
+
+
+</body>
+</html>
